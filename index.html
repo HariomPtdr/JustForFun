@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Matcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <h1>Random Match Engine</h1>
+    <p class="subtitle">Enter 5 items in each stack and generate random pairings.</p>
+
+    <div class="stacks">
+
+        <div class="stack glass">
+            <h2>Stack A</h2>
+
+            <input type="text" placeholder="Item A1">
+            <input type="text" placeholder="Item A2">
+            <input type="text" placeholder="Item A3">
+            <input type="text" placeholder="Item A4">
+            <input type="text" placeholder="Item A5">
+        </div>
+
+        <div class="stack glass">
+            <h2>Stack B</h2>
+
+            <input type="text" placeholder="Item B1">
+            <input type="text" placeholder="Item B2">
+            <input type="text" placeholder="Item B3">
+            <input type="text" placeholder="Item B4">
+            <input type="text" placeholder="Item B5">
+        </div>
+
+    </div>
+
+    <div class="actions">
+        <button id="fillA">Auto Fill Stack A</button>
+        <button id="fillB">Auto Fill Stack B</button>
+    </div>
+
+    <button id="matchBtn">
+        Match Randomly
+    </button>
+
+    <div id="animationArea"></div>
+
+    <div class="results glass">
+        <h2>Match Results</h2>
+        <div id="resultContainer"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
